@@ -554,7 +554,7 @@ with s3:
         st.session_state.workflow_step = 3
 with s4:
     mock_completed = st.session_state.get("mock_completed", False)
-    if st.button("4. Mock Complete", width="stretch", type="primary" if st.session_state.workflow_step == 4 else "secondary", disabled=not mock_completed):
+    if st.button("4. Process Complete", width="stretch", type="primary" if st.session_state.workflow_step == 4 else "secondary", disabled=not mock_completed):
         st.session_state.workflow_step = 4
 
 tab1, tab2, tab3, tab4 = st.tabs([
